@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriAção - Monte seu prato</title>
+    <link rel="stylesheet" href="nutricao.css">
+</head>
+<body>
+    <header>
+        <h1>NutriAção</h1>
+        <p>Monte seu prato saudável e descubra os segredos da alimentação de verdade!</p>
+    </header>
+
+    <section class="monte-prato">
+        <h2>Monte seu prato</h2>
+        <div class="food-options">
+            <button data-type="proteina">Proteínas</button>
+            <button data-type="carboidrato">Carboidratos</button>
+            <button data-type="verdura">Verduras</button>
+            <button data-type="fruta">Frutas</button>
+            <button data-type="ultraprocessado">Ultraprocessados</button>
+        </div>
+
+        <div class="plate">
+            <h3>Seu prato:</h3>
+            <ul id="plate-list"></ul>
+        </div>
+
+        <div id="message"></div>
+    </section>
+
+    <script src="nutricao.js"></script>
+</body>
+</html>
